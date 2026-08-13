@@ -1,0 +1,100 @@
+[
+  {
+    "start_time": 5.0,
+    "end_time": 12.0,
+    "camera": "camera1",
+    "reason": "speech detected, energy=0.075",
+    "transition": "Fade"
+  },
+  {
+    "start_time": 29.28,
+    "end_time": 39.28,
+    "camera": "camera2",
+    "reason": "applause detected, energy=0.095",
+    "transition": "Cut"
+  },
+  {
+    "start_time": 22.0,
+    "end_time": 26.0,
+    "camera": "camera1",
+    "reason": "speech detected, energy=0.077",
+    "transition": "Cut"
+  },
+  {
+    "start_time": 43.28,
+    "end_time": 45.78,
+    "camera": "camera2",
+    "reason": "applause detected, energy=0.183",
+    "transition": "Cut"
+  },
+  {
+    "start_time": 29.5,
+    "end_time": 38.5,
+    "camera": "camera1",
+    "reason": "speech detected, energy=0.021",
+    "transition": "Cut"
+  },
+  {
+    "start_time": 40.5,
+    "end_time": 91.0,
+    "camera": "camera1",
+    "reason": "speech detected, energy=0.022",
+    "transition": "Cut"
+  },
+  {
+    "start_time": 91.5,
+    "end_time": 97.0,
+    "camera": "camera1",
+    "reason": "speech detected, energy=0.207",
+    "transition": "Cut"
+  },
+  {
+    "start_time": 116.78,
+    "end_time": 121.28,
+    "camera": "camera2",
+    "reason": "applause detected, energy=0.026",
+    "transition": "Cut"
+  },
+  {
+    "start_time": 104.0,
+    "end_time": 108.5,
+    "camera": "camera1",
+    "reason": "speech detected, energy=0.086",
+    "transition": "Cut"
+  },
+  {
+    "start_time": 109.5,
+    "end_time": 115.0,
+    "camera": "camera1",
+    "reason": "speech detected, energy=0.093",
+    "transition": "Cut"
+  },
+  {
+    "start_time": 115.5,
+    "end_time": 121.0,
+    "camera": "camera1",
+    "reason": "speech detected, energy=0.022",
+    "transition": "Cut"
+  },
+  {
+    "start_time": 121.5,
+    "end_time": 139.0,
+    "camera": "camera1",
+    "reason": "speech detected, energy=0.028",
+    "transition": "Cut"
+  },
+  {
+    "start_time": 139.5,
+    "end_time": 176.0,
+    "camera": "camera1",
+    "reason": "speech detected, energy=0.050",
+    "transition": "Cut"
+  },
+  {
+    "start_time": 176.5,
+    "end_time": 194.0,
+    "camera": "camera1",
+    "reason": "speech detected, energy=0.024",
+    "transition": "Cut"
+  }
+]
